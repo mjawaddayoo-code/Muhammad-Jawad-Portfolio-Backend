@@ -1,0 +1,354 @@
+{
+  "projects": [
+    {
+      "title": "HyperCommerce — Enterprise Store Platform",
+      "description": "Full-stack e-commerce engine with React frontend, Redux state management, Express/Node.js REST backend, MongoDB database schemas, secure JWT authentication, and Stripe checkout integration.",
+      "category": "mern",
+      "techTags": [
+        "React.js",
+        "Node.js",
+        "Express",
+        "MongoDB",
+        "Stripe"
+      ],
+      "liveUrl": "#",
+      "githubUrl": "https://github.com/muhammad-jawad13",
+      "gradientClass": "grad-blue",
+      "symbol": "🛒",
+      "codeSnippet": "const order = await Order.create({ user, items, total });",
+      "year": "2026",
+      "label": "MERN STACK"
+    },
+    {
+      "title": "DevPulse — Real-Time Developer Network",
+      "description": "Social collaboration platform for software engineers. Includes live interactive feeds, syntax highlighted code sharing, real-time likes/comments with Socket.io, user profiles, and JWT security.",
+      "category": "mern",
+      "techTags": [
+        "React.js",
+        "Node.js",
+        "Socket.io",
+        "MongoDB",
+        "JWT"
+      ],
+      "liveUrl": "#",
+      "githubUrl": "https://github.com/muhammad-jawad13",
+      "gradientClass": "grad-purple",
+      "symbol": "💬",
+      "codeSnippet": "socket.on(\"streamMessage\", (payload) => broadcast(payload));",
+      "year": "2026",
+      "label": "REAL-TIME MERN"
+    },
+    {
+      "title": "CyberSphere — 3D WebGL Showcase",
+      "description": "Immersive 3D web experience built with Three.js, particle physics, metallic PBR shaders, dynamic camera choreographies, and smooth GSAP state transitions.",
+      "category": "frontend",
+      "techTags": [
+        "Three.js",
+        "WebGL",
+        "JavaScript",
+        "GSAP",
+        "CSS3"
+      ],
+      "liveUrl": "#boot",
+      "githubUrl": "https://github.com/muhammad-jawad13",
+      "gradientClass": "grad-cyan",
+      "symbol": "🌐",
+      "codeSnippet": "renderer.render(scene, camera); // 60 FPS Fluid",
+      "year": "2026",
+      "label": "WEBGL • THREE.JS"
+    },
+    {
+      "title": "SecureAuth & Microservice API Gateway",
+      "description": "High-throughput Node.js & Express RESTful API gateway with token-based authentication (JWT), role-based access control (RBAC), rate-limiting, and MongoDB transactional operations.",
+      "category": "backend",
+      "techTags": [
+        "Node.js",
+        "Express.js",
+        "MongoDB",
+        "Python",
+        "JWT"
+      ],
+      "liveUrl": "#",
+      "githubUrl": "https://github.com/muhammad-jawad13",
+      "gradientClass": "grad-emerald",
+      "symbol": "⚡",
+      "codeSnippet": "app.use('/api/v1/auth', authRouter); // Protected",
+      "year": "2026",
+      "label": "BACKEND ARCHITECTURE"
+    }
+  ],
+  "skills": [
+    {
+      "category": "frontend",
+      "name": "React.js (Hooks, SPAs)",
+      "percentage": 90
+    },
+    {
+      "category": "frontend",
+      "name": "JavaScript (ES6+, DOM)",
+      "percentage": 92
+    },
+    {
+      "category": "frontend",
+      "name": "HTML5 / Modern CSS / SCSS",
+      "percentage": 95
+    },
+    {
+      "category": "frontend",
+      "name": "Three.js • WebGL Depth",
+      "percentage": 82
+    },
+    {
+      "category": "backend",
+      "name": "Node.js Runtime",
+      "percentage": 89
+    },
+    {
+      "category": "backend",
+      "name": "Express.js Framework",
+      "percentage": 90
+    },
+    {
+      "category": "backend",
+      "name": "RESTful APIs & Routing",
+      "percentage": 91
+    },
+    {
+      "category": "backend",
+      "name": "JWT • Authentication Security",
+      "percentage": 88
+    },
+    {
+      "category": "database",
+      "name": "MongoDB NoSQL Database",
+      "percentage": 88
+    },
+    {
+      "category": "database",
+      "name": "Mongoose Schema Modeling",
+      "percentage": 90
+    },
+    {
+      "category": "database",
+      "name": "Data Aggregations & Indexes",
+      "percentage": 85
+    },
+    {
+      "category": "database",
+      "name": "CRUD • Transactional Logic",
+      "percentage": 92
+    },
+    {
+      "category": "tools",
+      "name": "Python (Sukkur IBA Training)",
+      "percentage": 84
+    },
+    {
+      "category": "tools",
+      "name": "Git • GitHub Version Control",
+      "percentage": 90
+    },
+    {
+      "category": "tools",
+      "name": "Postman API Testing & Docs",
+      "percentage": 88
+    },
+    {
+      "category": "tools",
+      "name": "Responsive Design • Mobile-First",
+      "percentage": 95
+    }
+  ],
+  "services": [
+    {
+      "icon": "⚛️",
+      "title": "Full-Stack MERN Apps",
+      "description": "End-to-end web apps with scalable React component hierarchies and resilient Node/Express backends.",
+      "tags": [
+        "React.js",
+        "Node.js",
+        "Express",
+        "MongoDB"
+      ],
+      "order": 1
+    },
+    {
+      "icon": "🎨",
+      "title": "Frontend & Responsive UI",
+      "description": "Pixel-perfect, mobile-first user interfaces with modern CSS, micro-interactions, and 3D depth.",
+      "tags": [
+        "Modern CSS",
+        "Responsive",
+        "Three.js",
+        "UI/UX"
+      ],
+      "order": 2
+    },
+    {
+      "icon": "⚙️",
+      "title": "REST APIs & Security",
+      "description": "Modular RESTful API endpoints, token-based JWT authentication, rate-limiting, and middleware.",
+      "tags": [
+        "REST APIs",
+        "JWT",
+        "Middleware",
+        "Security"
+      ],
+      "order": 3
+    },
+    {
+      "icon": "🗄️",
+      "title": "Database & Python Scripting",
+      "description": "NoSQL data modeling with MongoDB and Mongoose, coupled with algorithmic Python scripting.",
+      "tags": [
+        "MongoDB",
+        "Mongoose",
+        "Python",
+        "Data Logic"
+      ],
+      "order": 4
+    }
+  ],
+  "journey": [
+    {
+      "period": "2025 — 2026",
+      "current": true,
+      "kicker": "FULL-STACK CERTIFICATION",
+      "organization": "Saylani Mass I.T Training (S.M.I.T)",
+      "degree": "Web Development & Software Engineering",
+      "description": "Immersive industry training covering modern frontend and backend architectures, JavaScript algorithms, React SPAs, Node.js REST APIs, and MongoDB database modeling.",
+      "pills": [
+        "MERN Stack",
+        "React.js",
+        "Node.js",
+        "MongoDB"
+      ],
+      "order": 1
+    },
+    {
+      "period": "2026",
+      "current": false,
+      "kicker": "SPECIALIZATION",
+      "organization": "Sukkur IBA University",
+      "degree": "Python Development Program",
+      "description": "Advanced training in Python programming, algorithmic logic, backend integrations, and computational problem-solving at one of Pakistan's highest-ranked institutes.",
+      "pills": [
+        "Python",
+        "Algorithms",
+        "Backend Scripting"
+      ],
+      "order": 2
+    },
+    {
+      "period": "2025 — 2027",
+      "current": false,
+      "kicker": "ACADEMIC FOUNDATION",
+      "organization": "Islamia College Sukkur",
+      "degree": "Engineering Studies",
+      "description": "Rigorous scientific, mathematical, and logical problem-solving foundation fostering analytical methodology.",
+      "pills": [
+        "Engineering",
+        "Mathematics",
+        "Analytical Logic"
+      ],
+      "order": 3
+    },
+    {
+      "period": "2020 — 2025",
+      "current": false,
+      "kicker": "SECONDARY EDUCATION",
+      "organization": "THE DREAM SCHOOL & INSTITUTE OF EDUCATION, SUKKUR",
+      "degree": "Biology, General Studies",
+      "description": "Graduated with strong academic distinction and general science fundamentals.",
+      "pills": [],
+      "order": 4
+    }
+  ],
+  "settings": {
+    "name": "Muhammad Jawad",
+    "role": "MERN Stack Developer",
+    "location": "Sukkur, Sindh, Pakistan",
+    "email": "mjawaddayoo@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/muhammad-jawad13",
+    "github": "https://github.com/muhammad-jawad13",
+    "instagram": "",
+    "facebook": "",
+    "whatsapp": "",
+    "profileImage": "/api/assets/profile.jpg",
+    "logo": "/api/assets/logo.svg",
+    "availability": "Immediate for Roles & Projects",
+    "heroLead": "Crafting scalable web architectures, resilient RESTful APIs with **Node.js, Express, and MongoDB**, and high-performance, responsive single-page applications with **React.js**.",
+    "about": [
+      "I am a results-oriented **MERN Stack Developer** based in **Sukkur, Sindh, Pakistan**. My work is anchored at the intersection of logical backend engineering and elegant, accessible frontend user experiences.",
+      "I believe in clean architecture, type safety, modular component systems, and writing maintainable code that scales smoothly as business demands grow.",
+      "Having undergone hands-on intensive training at **Saylani Mass I.T Training (S.M.I.T)** and computational Python programming at **Sukkur IBA University**, I bring both practical project experience and scientific problem-solving methodology to every development sprint."
+    ],
+    "techCloud": [
+      "React.js",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "JavaScript (ES6+)",
+      "Python",
+      "Three.js",
+      "Mongoose",
+      "RESTful APIs",
+      "JWT",
+      "Redux",
+      "Git / GitHub",
+      "Saylani S.M.I.T",
+      "Sukkur IBA"
+    ],
+    "marquee": "REACT.JS ✦ NODE.JS ✦ MONGODB ✦ EXPRESS.JS ✦ MERN STACK DEVELOPER ✦ RESTFUL APIS ✦ JWT AUTH ✦ PYTHON ✦ SUKKUR, PK ✦",
+    "heroBadge": "AVAILABLE FOR MERN STACK WORK • 2026",
+    "heroGreeting": "Hello, I'm",
+    "heroRole": "MERN Stack Developer • Sukkur, PK",
+    "heroStats": [
+      "100% | Clean Code",
+      "★★★★★ | Dedication • 5.0",
+      "MERN | Specialist"
+    ],
+    "heroPills": [
+      "React.js",
+      "Node.js",
+      "MongoDB",
+      "Express.js",
+      "Python"
+    ],
+    "heroBadges": [
+      "High Performance",
+      "REST & JWT Secure"
+    ],
+    "cardNote": "Saylani S.M.I.T • IBA Sukkur",
+    "aboutHighlights": [
+      "End-to-End MERN | From schema modeling to responsive user interfaces.",
+      "Secure & Resilient | Token-based JWT auth, sanitized queries, rate-limiting."
+    ],
+    "aboutStatValue": "100%",
+    "aboutStatTitle": "Commitment to Quality",
+    "aboutStatText": "Clean code, modular folder structures, and high responsiveness across all devices.",
+    "education": "Islamia College Sukkur (Eng.)",
+    "certifications": "Saylani (S.M.I.T) • IBA Sukkur",
+    "coreStack": "React, Node, Express, MongoDB"
+  },
+  "certificates": [
+    {
+      "title": "Full-Stack Web Development (MERN)",
+      "issuer": "Saylani Mass I.T Training (S.M.I.T)",
+      "date": "2026",
+      "description": "Industry training covering React.js, Node.js, Express, MongoDB, REST APIs and JWT authentication.",
+      "image": "",
+      "credentialUrl": "",
+      "order": 1
+    },
+    {
+      "title": "Python Development Program",
+      "issuer": "Sukkur IBA University",
+      "date": "2026",
+      "description": "Python programming, algorithmic logic and backend scripting.",
+      "image": "",
+      "credentialUrl": "",
+      "order": 2
+    }
+  ]
+}
