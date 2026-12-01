@@ -21,7 +21,7 @@ const skillSchema = new mongoose.Schema({
   },
   icon: {
     type: String,
-    default: '⚡'
+    default: ''   // logo image link(s) "/api/files/<id>", comma separated (filled by seed or admin)
   }
 }, { timestamps: true });
 

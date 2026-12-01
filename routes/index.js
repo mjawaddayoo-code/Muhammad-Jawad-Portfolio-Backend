@@ -13,6 +13,7 @@ const project = require('../controllers/projectController');
 const message = require('../controllers/messageController');
 const settings = require('../controllers/settingsController');
 const visits = require('../controllers/visitController');
+const site = require('../controllers/siteController');
 const admins = require('../controllers/adminController');
 const { uploadImage, getFile } = require('../controllers/uploadController');
 
@@ -27,6 +28,7 @@ router.get('/auth/profile', protect, auth.getAdminProfile);
 router.put('/auth/password', protect, auth.changePassword);
 
 // ---------- Public ----------
+router.get('/site', site.getSite);
 router.get('/projects', project.getProjects);
 router.get('/skills', skills.list);
 router.get('/services', services.list);
@@ -76,13 +78,6 @@ router.post('/upload', protect, (req, res, next) => {
 }, uploadImage);
 
 router.get('/files/:id', getFile);
-
-// default photo + logo that ship with the backend (assets/ folder)
-router.get('/assets/:name', (req, res) => {
-  if (!['profile.jpg', 'logo.svg'].includes(req.params.name)) return res.status(404).end();
-  res.set('Cache-Control', 'public, max-age=86400');
-  res.sendFile(require('path').join(__dirname, '..', 'assets', req.params.name));
-});
 
 // ---------- Super admin: manage admins ----------
 router.get('/admins', protect, superOnly, admins.listAdmins);

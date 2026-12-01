@@ -1,4 +1,5 @@
 const Project = require('../models/Project');
+const Settings = require('../models/Settings');
 
 // @desc    Get all projects (public)
 // @route   GET /api/projects
@@ -37,13 +38,14 @@ const createProject = async (req, res) => {
       return res.status(400).json({ success: false, message: 'Title and description are required.' });
     }
 
+    const site = githubUrl ? null : await Settings.findOne({ key: 'main' });
     const newProject = await Project.create({
       title,
       description,
       category: category || 'mern',
       techTags: Array.isArray(techTags) ? techTags : (techTags ? techTags.split(',').map(t => t.trim()) : []),
       liveUrl: liveUrl || '#',
-      githubUrl: githubUrl || 'https://github.com/muhammad-jawad13',
+      githubUrl: githubUrl || (site && site.github) || '',
       gradientClass: gradientClass || 'grad-blue',
       symbol: symbol || '🚀',
       codeSnippet: codeSnippet || '// Production ready MERN',

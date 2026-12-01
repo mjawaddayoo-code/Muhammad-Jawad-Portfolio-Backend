@@ -1,5 +1,6 @@
 const mongoose = require('mongoose');
 const seed = require('../seedData.json').settings;
+const uiTexts = require('../uiTexts.json');
 
 const settingsSchema = new mongoose.Schema({
   key: { type: String, default: 'main', unique: true },
@@ -34,7 +35,9 @@ const settingsSchema = new mongoose.Schema({
   aboutStatText: { type: String, default: seed.aboutStatText },
   education: { type: String, default: seed.education },
   certifications: { type: String, default: seed.certifications },
-  coreStack: { type: String, default: seed.coreStack }
+  coreStack: { type: String, default: seed.coreStack },
+  // every menu / button / heading text of the website (key -> text), editable in Admin -> Website Texts
+  ui: { type: mongoose.Schema.Types.Mixed, default: () => ({ ...uiTexts }) }
 }, { timestamps: true });
 
 module.exports = mongoose.model('Settings', settingsSchema);

@@ -1,14 +1,12 @@
 const Settings = require('../models/Settings');
+const uiTexts = require('../uiTexts.json');
 
 const getOrCreate = async () => (await Settings.findOne({ key: 'main' })) || (await Settings.create({ key: 'main' }));
-
-// older databases stored the photo as a frontend file path; the files now live in this backend
-const LEGACY = { '/assets/profile.jpg': '/api/assets/profile.jpg', '/assets/logo.svg': '/api/assets/logo.svg' };
 
 exports.getSettings = async (req, res) => {
   try {
     const data = (await getOrCreate()).toObject();
-    ['profileImage', 'logo'].forEach((k) => { if (LEGACY[data[k]]) data[k] = LEGACY[data[k]]; });
+    data.ui = { ...uiTexts, ...(data.ui || {}) };   // a text that was never saved yet still has its default
     res.json({ success: true, data });
   }
   catch (e) { res.status(500).json({ success: false, message: 'Error fetching settings.' }); }
@@ -25,6 +23,12 @@ exports.updateSettings = async (req, res) => {
       if (req.body[k] === undefined) return;
       doc[k] = LISTS.includes(k) ? list(req.body[k]) : req.body[k];
     });
+    if (req.body.ui && typeof req.body.ui === 'object') {
+      const clean = {};
+      Object.keys(uiTexts).forEach((k) => { if (typeof req.body.ui[k] === 'string') clean[k] = req.body.ui[k]; });
+      doc.ui = { ...uiTexts, ...(doc.ui || {}), ...clean };
+      doc.markModified('ui');
+    }
     await doc.save();
     res.json({ success: true, message: 'Settings saved!', data: doc });
   } catch (e) { res.status(400).json({ success: false, message: e.message }); }
